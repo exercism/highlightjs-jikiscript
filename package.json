@@ -4,7 +4,7 @@
   "main": "dist/jikiscript.js",
   "types": "dist/jikiscript.d.ts",
   "type": "module",
-  "version": "0.0.2",
+  "version": "1.0.0",
   "author": {
     "name": "Jeremy Walker"
   },
