@@ -4,7 +4,7 @@
   "main": "dist/jikiscript.js",
   "types": "dist/jikiscript.d.ts",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Jeremy Walker"
   },
@@ -24,5 +24,9 @@
   },
   "peerDependencies": {
     "typescript": "^5.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exercism/highlightjs-jikiscript.git"
   }
 }
