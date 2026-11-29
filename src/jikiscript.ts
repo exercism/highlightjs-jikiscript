@@ -34,7 +34,8 @@ export default function (hljs: HLJSApi): Language {
     className: "bool"
   };
 
-  const OPERATORS =  "> < >= <= == != !"
+  // The longer operators come first, so ">=" isn't read as ">" then "=".
+  const OPERATORS = [">=", "<=", "==", "!=", ">", "<", "!"];
   const OPERATOR: Mode = {
     relevance: 0,
     match: hljs.regex.either(...OPERATORS),
@@ -64,9 +65,9 @@ export default function (hljs: HLJSApi): Language {
   const VARIABLE = {
     relevance: 0,
     match: hljs.regex.concat(
-      "\\b(?!",
+      "\\b(?!(?:",
       ALL_KWS.join("|"),
-      "\\b)",
+      ")\\b)",
       /[a-zA-Z_]\w*(?:[?!]|\b)/
     ),
     className: "variableName"

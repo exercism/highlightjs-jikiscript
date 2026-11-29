@@ -1,0 +1,12 @@
+set count to 0
+repeat 5 times do
+  change count to count + 1
+end
+if count is 5 and not done do
+  log "finished"
+else do
+  log count
+end
+for each item in [1, 2, 3] do
+  log item * 2
+end

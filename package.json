@@ -1,6 +1,6 @@
 {
   "name": "@exercism/highlightjs-jikiscript",
-  "module": "dist/jikiscript.ts",
+  "module": "dist/jikiscript.js",
   "main": "dist/jikiscript.js",
   "types": "dist/jikiscript.d.ts",
   "type": "module",

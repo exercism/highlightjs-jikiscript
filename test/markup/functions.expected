@@ -1,4 +1,4 @@
-<span class="hljs-title function_ invoke__">Cube</span> <span class="hljs-built_in">←</span> <span class="hljs-built_in">×</span><span class="hljs-built_in">×</span><span class="hljs-built_in">.</span><span class="hljs-built_in">.</span>
-<span class="hljs-title function_ invoke__">Cube</span> <span class="hljs-built_in">=</span> <span class="hljs-punctuation">(</span><span class="hljs-built_in">×</span><span class="hljs-built_in">×</span><span class="hljs-built_in">.</span><span class="hljs-built_in">.</span><span class="hljs-punctuation">)</span>
-<span class="hljs-title function_ invoke__">TimesThree</span> <span class="hljs-built_in">←</span> <span class="hljs-meta">|1.1</span> <span class="hljs-built_in">×</span><span class="hljs-number">3</span>
-<span class="hljs-title function_ invoke__">TimesThree</span> <span class="hljs-built_in">←</span> <span class="hljs-meta">|1</span> <span class="hljs-built_in">×</span><span class="hljs-number">3</span>
+<span class="hljs-comment">// Greets the person</span>
+<span class="hljs-keyword">function</span> <span class="hljs-variableName">greet</span> <span class="hljs-keyword">with</span> <span class="hljs-variableName">name</span> <span class="hljs-keyword">do</span>
+  <span class="hljs-controlKeyword">return</span> <span class="hljs-variableName">concatenate</span><span class="hljs-paren">(</span><span class="hljs-string">&quot;Hello, &quot;</span>, <span class="hljs-variableName">name</span><span class="hljs-paren">)</span>
+<span class="hljs-keyword">end</span>
